@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marmm The Klinik | Hair Transplant & Cosmetic Surgery, Indore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0F3D3B;
+  --forest-deep:#0A2B29;
+  --ivory:#FAF6EF;
+  --gold:#C9A15F;
+  --gold-soft:#E4CFA0;
+  --blush:#E8C9BC;
+  --ink:#1C2422;
+  --line: rgba(15,61,59,0.14);
+  --max: 1180px;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Manrope', sans-serif;
+  color:var(--ink);
+  background:var(--ivory);
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.display{font-family:'Fraunces', serif;}
+a{text-decoration:none; color:inherit;}
+img{max-width:100%; display:block;}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 24px;}
+.eyebrow{
+  font-size:12px; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--gold); font-weight:700; display:flex; align-items:center; gap:10px;
+}
+.eyebrow::before{content:""; width:24px; height:1px; background:var(--gold);}
+
+/* ===== Top utility bar ===== */
+.utility{
+  background:var(--forest-deep); color:var(--ivory); font-size:13px;
+}
+.utility .wrap{display:flex; justify-content:space-between; align-items:center; padding:8px 24px; gap:12px; flex-wrap:wrap;}
+.utility a{opacity:.9;}
+.utility a:hover{opacity:1;}
+.utility .u-left{display:flex; gap:18px; flex-wrap:wrap;}
+.utility .u-left span{opacity:.7;}
+
+/* ===== Nav ===== */
+header{
+  position:sticky; top:0; z-index:50;
+  background:rgba(250,246,239,0.9); backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+nav.wrap{
+  display:flex; align-items:center; justify-content:space-between;
+  height:78px;
+}
+.logo{display:flex; flex-direction:column; line-height:1;}
+.logo b{font-family:'Fraunces', serif; font-size:22px; font-weight:600; letter-spacing:.01em;}
+.logo span{font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-top:4px;}
+.nav-links{display:flex; gap:30px; font-size:14px; font-weight:600;}
+.nav-links a{position:relative; padding:4px 0;}
+.nav-links a::after{
+  content:""; position:absolute; bottom:0; left:0; width:0; height:2px;
+  background:var(--gold); transition:width .25s ease;
+}
+.nav-links a:hover::after{width:100%;}
+.nav-cta{
+  background:var(--forest); color:var(--ivory); padding:11px 22px; border-radius:100px;
+  font-size:14px; font-weight:700; display:flex; align-items:center; gap:8px;
+  transition:transform .2s ease, background .2s ease;
+}
+.nav-cta:hover{background:var(--forest-deep); transform:translateY(-1px);}
+.burger{display:none; flex-direction:column; gap:5px; cursor:pointer; z-index:60;}
+.burger div{width:26px; height:2px; background:var(--ink);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative; padding:100px 0 90px; overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(201,161,95,0.16), transparent 45%),
+    var(--ivory);
+}
+.hero-grid{
+  display:grid; grid-template-columns:1.1fr .9fr; gap:60px; align-items:center;
+}
+.hero h1{
+  font-size:clamp(38px, 5.4vw, 68px); font-weight:600; line-height:1.03; letter-spacing:-.01em;
+  color:var(--forest-deep);
+}
+.hero h1 em{font-style:italic; color:var(--gold); font-weight:500;}
+.hero p.lead{
+  font-size:17px; line-height:1.7; color:#3d4744; margin-top:22px; max-width:480px;
+}
+.hero-cta{display:flex; gap:14px; margin-top:34px; flex-wrap:wrap;}
+.btn{
+  padding:15px 28px; border-radius:100px; font-weight:700; font-size:14.5px;
+  display:inline-flex; align-items:center; gap:9px; transition:all .22s ease; border:1px solid transparent;
+}
+.btn-primary{background:var(--forest); color:var(--ivory);}
+.btn-primary:hover{background:var(--forest-deep); transform:translateY(-2px); box-shadow:0 12px 24px -8px rgba(15,61,59,.5);}
+.btn-ghost{border-color:var(--forest); color:var(--forest);}
+.btn-ghost:hover{background:var(--forest); color:var(--ivory);}
+
+.hero-meta{display:flex; gap:28px; margin-top:44px; flex-wrap:wrap;}
+.hero-meta .m{display:flex; flex-direction:column;}
+.hero-meta .m b{font-family:'Fraunces',serif; font-size:26px; color:var(--forest-deep);}
+.hero-meta .m span{font-size:12px; color:#5a655f; letter-spacing:.02em;}
+
+/* hero image panel */
+.hero-visual{position:relative; height:520px; border-radius:28px; overflow:hidden; box-shadow:0 30px 60px -20px rgba(10,43,41,.5);}
+.hero-img{width:100%; height:100%; object-fit:cover;}
+.growth-card{
+  position:absolute; left:24px; right:24px; bottom:24px;
+  background:rgba(250,246,239,.96); border-radius:18px; padding:20px 22px;
+  display:flex; justify-content:space-between; align-items:center;
+}
+.growth-card b{font-family:'Fraunces', serif; font-size:15px; color:var(--forest-deep);}
+.growth-card span{font-size:12px; color:#5a655f;}
+.rating-chip{
+  position:absolute; top:24px; left:24px; background:rgba(250,246,239,.96);
+  border-radius:14px; padding:12px 16px; display:flex; align-items:center; gap:10px;
+}
+.rating-chip b{font-family:'Fraunces',serif; font-size:20px; color:var(--forest-deep);}
+.rating-chip span{font-size:11px; color:#5a655f; display:block;}
+.stars{color:var(--gold); font-size:13px; letter-spacing:1px;}
+
+/* ===== marquee strip ===== */
+.strip{background:var(--forest-deep); color:var(--gold-soft); padding:14px 0; overflow:hidden; white-space:nowrap;}
+.strip .track{display:inline-block; animation:scroll 26s linear infinite; font-size:13px; letter-spacing:.06em; font-weight:600;}
+.strip .track span{margin:0 26px;}
+@keyframes scroll{0%{transform:translateX(0);} 100%{transform:translateX(-50%);}}
+
+/* ===== Section shell ===== */
+section{padding:100px 0;}
+.section-head{max-width:640px; margin-bottom:56px;}
+.section-head h2{font-size:clamp(30px,4vw,44px); font-weight:600; color:var(--forest-deep); margin-top:14px; line-height:1.1;}
+.section-head p{margin-top:16px; color:#4a5450; font-size:15.5px; line-height:1.7;}
+
+/* ===== Services ===== */
+.services-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:2px; background:var(--line); border:1px solid var(--line); border-radius:20px; overflow:hidden;}
+.service{background:var(--ivory); transition:background .25s ease;}
+.service:hover{background:#fff;}
+.service-img{width:100%; height:180px; object-fit:cover;}
+.service-body{padding:28px 30px 34px;}
+.service .num{font-family:'Fraunces',serif; font-size:13px; color:var(--gold); font-weight:600;}
+.service h3{font-size:21px; font-weight:600; margin-top:14px; color:var(--forest-deep);}
+.service p{font-size:14px; color:#4a5450; margin-top:10px; line-height:1.65;}
+
+/* ===== About / split ===== */
+.about{background:var(--forest); color:var(--ivory);}
+.about .section-head p{color:rgba(250,246,239,.75);}
+.about .eyebrow{color:var(--gold-soft);}
+.about .section-head h2{color:var(--ivory);}
+.about-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;}
+.about-list{display:flex; flex-direction:column; gap:26px;}
+.about-item{display:flex; gap:18px; border-top:1px solid rgba(250,246,239,.15); padding-top:22px;}
+.about-item:first-child{border-top:none; padding-top:0;}
+.about-item .ai-num{font-family:'Fraunces',serif; font-size:15px; color:var(--gold-soft); min-width:34px;}
+.about-item h4{font-size:17px; font-weight:700; margin-bottom:6px;}
+.about-item p{font-size:14px; color:rgba(250,246,239,.7); line-height:1.6;}
+
+/* ===== Gallery ===== */
+.gallery-grid{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:16px;
+}
+.gallery-grid img{
+  width:100%; height:230px; object-fit:cover; border-radius:16px;
+  transition:transform .35s ease;
+}
+.gallery-grid img:hover{transform:scale(1.03);}
+
+/* ===== Timing / Contact bar section ===== */
+.info-cards{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+.info-card{
+  border:1px solid var(--line); border-radius:20px; padding:30px 28px; background:#fff;
+}
+.info-card .icon-txt{font-size:12px; text-transform:uppercase; letter-spacing:.14em; color:var(--gold); font-weight:700;}
+.info-card h3{font-family:'Fraunces',serif; font-size:22px; margin-top:14px; color:var(--forest-deep);}
+.info-card p{font-size:14.5px; color:#4a5450; margin-top:10px; line-height:1.6;}
+.info-card a.tel{color:var(--forest); font-weight:700; display:inline-block; margin-top:8px;}
+
+/* ===== Location / map ===== */
+.location{display:grid; grid-template-columns:1fr 1fr; gap:0; border-radius:24px; overflow:hidden; border:1px solid var(--line);}
+.location .map-side{min-height:380px; background:linear-gradient(135deg, var(--blush), var(--gold-soft)); position:relative;}
+.location .map-side::after{
+  content:"📍"; position:absolute; top:50%; left:50%; transform:translate(-50%,-60%); font-size:40px;
+}
+.location .txt-side{background:#fff; padding:46px 44px; display:flex; flex-direction:column; justify-content:center;}
+.location .txt-side h3{font-family:'Fraunces',serif; font-size:26px; color:var(--forest-deep);}
+.location .txt-side p{margin-top:14px; color:#4a5450; font-size:15px; line-height:1.7;}
+.location .btn-primary{margin-top:24px; align-self:flex-start;}
+
+/* ===== CTA banner ===== */
+.cta-banner{
+  background:linear-gradient(120deg, var(--forest-deep), var(--forest));
+  color:var(--ivory); text-align:center; border-radius:28px; padding:70px 40px; margin:0 24px;
+}
+.cta-banner h2{font-size:clamp(28px,4vw,42px); font-weight:600;}
+.cta-banner p{margin-top:14px; color:rgba(250,246,239,.75); max-width:520px; margin-left:auto; margin-right:auto;}
+.cta-banner .hero-cta{justify-content:center; margin-top:30px;}
+
+/* ===== Footer ===== */
+footer{background:var(--forest-deep); color:rgba(250,246,239,.7); padding:60px 0 30px; margin-top:60px;}
+.footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; padding-bottom:40px; border-bottom:1px solid rgba(250,246,239,.12);}
+footer h4{color:var(--ivory); font-size:14px; margin-bottom:16px; letter-spacing:.04em;}
+footer .flogo{font-family:'Fraunces',serif; font-size:24px; color:var(--ivory); font-weight:600;}
+footer p{font-size:14px; line-height:1.7; margin-top:12px; max-width:320px;}
+footer ul{list-style:none;}
+footer li{margin-bottom:10px; font-size:14px;}
+footer li a:hover{color:var(--gold-soft);}
+.foot-bottom{display:flex; justify-content:space-between; padding-top:24px; font-size:12.5px; flex-wrap:wrap; gap:10px;}
+
+/* ===== Sticky mobile CTA ===== */
+.mobile-cta{
+  display:none; position:fixed; bottom:0; left:0; right:0; z-index:80;
+  background:var(--forest-deep); padding:12px 16px; gap:10px;
+}
+.mobile-cta a{
+  flex:1; text-align:center; padding:13px; border-radius:12px; font-weight:700; font-size:14px;
+  display:flex; align-items:center; justify-content:center; gap:6px;
+}
+.mobile-cta .call{background:var(--gold); color:var(--forest-deep);}
+.mobile-cta .wa{background:var(--ivory); color:var(--forest-deep);}
+
+/* ===== Responsive ===== */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{height:400px; order:-1;}
+  .about-grid{grid-template-columns:1fr; gap:36px;}
+  .services-grid{grid-template-columns:1fr 1fr;}
+  .info-cards{grid-template-columns:1fr;}
+  .location{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr; gap:28px;}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:720px){
+  .utility{display:none;}
+  .nav-links{
+    position:fixed; top:0; right:0; height:100vh; width:74%; max-width:320px;
+    background:var(--forest-deep); flex-direction:column; padding:100px 32px; gap:26px;
+    transform:translateX(100%); transition:transform .3s ease; z-index:55;
+  }
+  .nav-links.open{transform:translateX(0);}
+  .nav-links a{color:var(--ivory); font-size:17px;}
+  .nav-cta{display:none;}
+  .burger{display:flex;}
+  .services-grid{grid-template-columns:1fr;}
+  section{padding:64px 0;}
+  .hero{padding:48px 0 60px;}
+  .hero-cta{flex-direction:column;}
+  .btn{width:100%; justify-content:center;}
+  .hero-meta{gap:20px;}
+  body{padding-bottom:70px;}
+  .mobile-cta{display:flex;}
+  .cta-banner{margin:0 16px; padding:46px 24px;}
+  .cta-banner .hero-cta{flex-direction:column;}
+  .gallery-grid{grid-template-columns:1fr 1fr; gap:10px;}
+  .gallery-grid img{height:150px;}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .strip .track{animation:none !important;}
+  .gallery-grid img{transition:none;}
+}
+
+/* ===== TABS SECTION ===== */
+.tabs-section{padding-top:70px;}
+.tabs-nav{
+  display:flex; gap:8px; border-bottom:1px solid var(--line); margin-bottom:40px;
+  flex-wrap:wrap;
+}
+.tab-btn{
+  background:none; border:none; cursor:pointer; font-family:'Manrope', sans-serif;
+  font-size:15px; font-weight:700; color:#5a655f; padding:14px 20px; position:relative;
+  transition:color .2s ease;
+}
+.tab-btn::after{
+  content:""; position:absolute; bottom:-1px; left:0; width:100%; height:2px;
+  background:var(--forest); transform:scaleX(0); transition:transform .25s ease;
+}
+.tab-btn.active{color:var(--forest-deep);}
+.tab-btn.active::after{transform:scaleX(1);}
+.tab-btn:hover{color:var(--forest-deep);}
+
+.tab-panel{display:none; animation:fadeIn .3s ease;}
+.tab-panel.active{display:block;}
+@keyframes fadeIn{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
+
+.panel-grid{display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:start;}
+.panel-grid h3{font-family:'Fraunces',serif; font-size:24px; color:var(--forest-deep); margin-bottom:14px;}
+.panel-grid p{color:#4a5450; font-size:15px; line-height:1.7; margin-bottom:8px;}
+.check-list{list-style:none; margin-top:18px; display:flex; flex-direction:column; gap:10px;}
+.check-list li{font-size:14.5px; color:#3d4744; padding-left:26px; position:relative;}
+.check-list li::before{content:"✓"; position:absolute; left:0; color:var(--gold); font-weight:700;}
+
+.panel-stats{display:flex; flex-direction:column; gap:20px;}
+.pstat{border:1px solid var(--line); border-radius:16px; padding:20px 24px; background:#fff;}
+.pstat b{font-family:'Fraunces',serif; font-size:26px; color:var(--forest-deep); display:block;}
+.pstat span{font-size:12.5px; color:#5a655f;}
+
+.tab-service-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
+.tab-service-item{
+  border:1px solid var(--line); border-radius:16px; padding:22px 20px; background:#fff;
+}
+.tab-service-item b{display:block; font-size:15.5px; color:var(--forest-deep); margin-bottom:6px;}
+.tab-service-item span{font-size:13.5px; color:#5a655f;}
+
+.review-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+.review-card{border:1px solid var(--line); border-radius:16px; padding:24px 22px; background:#fff;}
+.review-card .stars{color:var(--gold); font-size:14px; margin-bottom:12px;}
+.review-card p{font-size:14.5px; color:#3d4744; line-height:1.6; margin-bottom:12px;}
+.review-card span{font-size:12.5px; color:#8a938e;}
+.review-note{margin-top:18px; font-size:12.5px; color:#8a938e; font-style:italic;}
+
+.map-side.small{min-height:220px; border-radius:16px;}
+
+/* ===== BOOKING FORM ===== */
+.consult-form{max-width:760px; background:#fff; border:1px solid var(--line); border-radius:24px; padding:40px;}
+.form-row{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
+.form-group{margin-bottom:20px; display:flex; flex-direction:column; gap:8px;}
+.form-group label{font-size:13px; font-weight:700; color:var(--forest-deep);}
+.form-group input, .form-group select, .form-group textarea{
+  border:1px solid var(--line); border-radius:12px; padding:13px 16px; font-family:'Manrope', sans-serif;
+  font-size:14.5px; color:var(--ink); background:var(--ivory); transition:border-color .2s ease;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus{
+  outline:none; border-color:var(--gold);
+}
+.form-group textarea{resize:vertical;}
+.form-error{
+  display:none; background:#fdeceb; color:#a13a2f; border:1px solid #f3c9c4; border-radius:10px;
+  padding:12px 16px; font-size:13.5px; margin-bottom:16px;
+}
+.form-error.show{display:block;}
+.form-success{
+  display:none; background:#e9f5ee; color:#1e6b45; border:1px solid #bfe3cf; border-radius:10px;
+  padding:12px 16px; font-size:13.5px; margin-bottom:16px;
+}
+.form-success.show{display:block;}
+.form-note{font-size:12.5px; color:#8a938e; margin-top:14px;}
+
+/* ===== Floating action buttons ===== */
+.floating-actions{
+  position:fixed; right:24px; bottom:28px; display:flex; flex-direction:column; gap:12px; z-index:70;
+}
+.fab{
+  width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  font-size:21px; box-shadow:0 12px 24px -6px rgba(10,43,41,.45); border:none; cursor:pointer;
+  transition:transform .2s ease, opacity .25s ease;
+}
+.fab:hover{transform:translateY(-3px) scale(1.04);}
+.fab-call{background:var(--forest); color:var(--ivory);}
+.fab-wa{background:#25D366; color:#fff;}
+.fab-top{background:var(--gold); color:var(--forest-deep); opacity:0; pointer-events:none;}
+.fab-top.show{opacity:1; pointer-events:auto;}
+
+/* ===== Responsive additions ===== */
+@media (max-width:960px){
+  .panel-grid{grid-template-columns:1fr;}
+  .tab-service-grid{grid-template-columns:1fr 1fr;}
+  .review-grid{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+}
+@media (max-width:720px){
+  .tabs-nav{gap:2px; overflow-x:auto; flex-wrap:nowrap; -webkit-overflow-scrolling:touch;}
+  .tab-btn{padding:12px 14px; font-size:14px; white-space:nowrap;}
+  .tab-service-grid{grid-template-columns:1fr;}
+  .consult-form{padding:26px 20px;}
+  .floating-actions{bottom:86px; right:16px; gap:10px;}
+  .fab-call, .fab-wa{display:none;}
+  .fab{width:46px; height:46px; font-size:18px;}
+}
+
+</style>
+</head>
+<body>
+
+<div class="utility">
+  <div class="wrap">
+    <div class="u-left">
+      <span>Mon–Sat · 10 AM–8 PM</span>
+      <span>Sunday Closed</span>
+    </div>
+    <a href="tel:+919826988844">Call: 98269 88844 / 98269 88855</a>
+  </div>
+</div>
+
+<header>
+  <nav class="wrap">
+    <div class="logo"><b>Marmm</b><span>The Klinik</span></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#book">Book Now</a>
+      <a href="#location">Location</a>
+    </div>
+    <a href="tel:+919826988844" class="nav-cta">Call Now</a>
+    <div class="burger" id="burger"><div></div><div></div><div></div></div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Super-Specialty Clinic · Indore</div>
+      <h1>Hair, skin &amp; smile —<br>restored with <em>precision</em>.</h1>
+      <p class="lead">Marmm The Klinik is Indore's dedicated centre for FUE/FUT hair transplants, cosmetic &amp; plastic surgery, and advanced dental care — built on surgical precision and a calm, clinical experience.</p>
+      <div class="hero-cta">
+        <a href="tel:+919826988844" class="btn btn-primary">Call for Consultation</a>
+        <a href="https://wa.me/919826988855" class="btn btn-ghost" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <div class="hero-meta">
+        <div class="m"><b>4.7 ★</b><span>570+ Google Reviews</span></div>
+        <div class="m"><b>10AM–8PM</b><span>Mon – Sat</span></div>
+        <div class="m"><b>FUE / FUT</b><span>Graft-precise transplants</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1581701417601-fcc9a002b5df?auto=format&fit=crop&w=900&q=80" alt="Doctor consultation at Marmm The Klinik" class="hero-img">
+      <div class="rating-chip">
+        <b>4.7</b>
+        <div><span class="stars">★★★★★</span><span>570 reviews</span></div>
+      </div>
+      <div class="growth-card">
+        <div><b>Density Restored</b><span>Natural hairline design</span></div>
+        <span>FUE →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TABS SECTION ===== -->
+<section id="explore" class="tabs-section">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:32px;">
+      <div class="eyebrow">Explore The Klinik</div>
+      <h2>Everything about Marmm, in one place.</h2>
+    </div>
+
+    <div class="tabs-nav" role="tablist" aria-label="Clinic information tabs">
+      <button class="tab-btn active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
+      <button class="tab-btn" data-tab="services" role="tab" aria-selected="false">Services</button>
+      <button class="tab-btn" data-tab="reviews" role="tab" aria-selected="false">Reviews</button>
+      <button class="tab-btn" data-tab="location" role="tab" aria-selected="false">Location</button>
+    </div>
+
+    <div class="tab-panels">
+      <div class="tab-panel active" data-panel="overview" role="tabpanel">
+        <div class="panel-grid">
+          <div>
+            <h3>Super-specialty care, under one roof</h3>
+            <p>Marmm The Klinik is a dedicated cosmetic and hair restoration center in Anurag Nagar, Indore — offering FUE/FUT hair transplants, cosmetic &amp; plastic surgery, skin treatments, body contouring, and advanced dental care.</p>
+            <ul class="check-list">
+              <li>Specialist-led consultations before every procedure</li>
+              <li>Transparent estimates on grafts, pricing &amp; recovery</li>
+              <li>Open Monday–Saturday, 10 AM – 8 PM</li>
+            </ul>
+          </div>
+          <div class="panel-stats">
+            <div class="pstat"><b>4.7★</b><span>Google Rating</span></div>
+            <div class="pstat"><b>570+</b><span>Patient Reviews</span></div>
+            <div class="pstat"><b>2.4 km</b><span>From City Centre</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-panel="services" role="tabpanel">
+        <div class="tab-service-grid">
+          <div class="tab-service-item"><b>FUE / FUT Hair Transplant</b><span>Graft-precise, natural results</span></div>
+          <div class="tab-service-item"><b>Cosmetic &amp; Plastic Surgery</b><span>Facial &amp; reconstructive care</span></div>
+          <div class="tab-service-item"><b>Body Contouring</b><span>Shape-refining procedures</span></div>
+          <div class="tab-service-item"><b>Skin &amp; Laser Treatments</b><span>Rejuvenation &amp; correction</span></div>
+          <div class="tab-service-item"><b>Advanced Dental Care</b><span>Modern dental procedures</span></div>
+          <div class="tab-service-item"><b>Consultation &amp; Planning</b><span>One-on-one assessment</span></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-panel="reviews" role="tabpanel">
+        <div class="review-grid">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Very professional staff and clean setup. My hair transplant consultation was detailed and honest about what to expect."</p>
+            <span>— Google Review</span>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Good experience overall. The doctor explained the procedure clearly before going ahead."</p>
+            <span>— Google Review</span>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★☆</div>
+            <p>"Convenient location near Renaissance College. Timely appointment and courteous staff."</p>
+            <span>— Google Review</span>
+          </div>
+        </div>
+        <p class="review-note">Showing sample reviews. Replace with your actual Google review quotes and ratings.</p>
+      </div>
+
+      <div class="tab-panel" data-panel="location" role="tabpanel">
+        <div class="panel-grid">
+          <div>
+            <h3>154, Opposite Renaissance College</h3>
+            <p>Anurag Nagar, Indore, Madhya Pradesh 452011</p>
+            <p>Open Monday to Saturday, 10:00 AM – 8:00 PM. Closed on Sundays.</p>
+            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Marmm+The+Klinik+Indore" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+          <div class="map-side small"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="track">
+    <span>FUE Hair Transplant</span><span>·</span><span>FUT Hair Transplant</span><span>·</span><span>Cosmetic &amp; Plastic Surgery</span><span>·</span><span>Body Contouring</span><span>·</span><span>Advanced Dental Care</span><span>·</span><span>Skin &amp; Laser Treatments</span><span>·</span>
+    <span>FUE Hair Transplant</span><span>·</span><span>FUT Hair Transplant</span><span>·</span><span>Cosmetic &amp; Plastic Surgery</span><span>·</span><span>Body Contouring</span><span>·</span><span>Advanced Dental Care</span><span>·</span><span>Skin &amp; Laser Treatments</span><span>·</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What We Treat</div>
+      <h2>Core treatments, delivered with surgical care.</h2>
+      <p>Every procedure at Marmm is planned around your face, scalp, and skin — not a template. Here's where we specialise.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1643837833100-8b2ebd7127bc?auto=format&fit=crop&w=600&q=80" alt="FUE hair transplant procedure" class="service-img">
+        <div class="service-body"><div class="num">01</div><h3>FUE / FUT Hair Transplant</h3><p>Graft-precise extraction and implantation for a natural hairline and lasting density.</p></div>
+      </div>
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=600&q=80" alt="Cosmetic skin treatment" class="service-img">
+        <div class="service-body"><div class="num">02</div><h3>Cosmetic &amp; Plastic Surgery</h3><p>Facial and reconstructive procedures tailored to individual anatomy and goals.</p></div>
+      </div>
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1512663150964-d8f43c899f76?auto=format&fit=crop&w=600&q=80" alt="Body contouring consultation" class="service-img">
+        <div class="service-body"><div class="num">03</div><h3>Body Contouring</h3><p>Sculpting procedures designed to refine shape with minimal downtime.</p></div>
+      </div>
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80" alt="Laser and skin care treatment" class="service-img">
+        <div class="service-body"><div class="num">04</div><h3>Skin &amp; Laser Treatments</h3><p>Advanced laser therapy for skin rejuvenation, pigmentation, and texture correction.</p></div>
+      </div>
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1662837625421-5fd8ed6131a0?auto=format&fit=crop&w=600&q=80" alt="Advanced dental care" class="service-img">
+        <div class="service-body"><div class="num">05</div><h3>Advanced Dental Care</h3><p>Comprehensive dental procedures performed with modern clinical equipment.</p></div>
+      </div>
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1666622834007-ce09600ee75a?auto=format&fit=crop&w=600&q=80" alt="Patient consultation and planning" class="service-img">
+        <div class="service-body"><div class="num">06</div><h3>Consultation &amp; Planning</h3><p>One-on-one assessment to map the right procedure and realistic expectations.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="section-head" style="margin-bottom:0;">
+        <div class="eyebrow">Why Marmm</div>
+        <h2>A clinic built around one idea: precision you can see.</h2>
+        <p>Located opposite Renaissance College in Anurag Nagar, Marmm The Klinik has earned a 4.7 rating across 570+ reviews from patients across Indore and beyond.</p>
+      </div>
+    </div>
+    <div class="about-list">
+      <div class="about-item"><div class="ai-num">01</div><div><h4>Specialist-led procedures</h4><p>Every transplant and surgery is planned and performed under specialist supervision.</p></div></div>
+      <div class="about-item"><div class="ai-num">02</div><div><h4>Multi-discipline care</h4><p>Hair, skin, cosmetic surgery and dental care under a single trusted roof.</p></div></div>
+      <div class="about-item"><div class="ai-num">03</div><div><h4>Patient-first consultations</h4><p>Transparent planning on graft estimates, pricing, and recovery before you decide.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Inside Marmm</div>
+      <h2>Consultation rooms &amp; treatment care.</h2>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1643660526741-094639fbe53a?auto=format&fit=crop&w=700&q=80" alt="Clinic treatment room">
+      <img src="https://images.unsplash.com/photo-1581701417601-fcc9a002b5df?auto=format&fit=crop&w=700&q=80" alt="Doctor patient consultation">
+      <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=700&q=80" alt="Skin care treatment session">
+      <img src="https://images.unsplash.com/photo-1662837625421-5fd8ed6131a0?auto=format&fit=crop&w=700&q=80" alt="Dental consultation">
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING FORM ===== -->
+<section id="book">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>Book a consultation.</h2>
+      <p>Fill this in and it opens WhatsApp with your details pre-filled — our team replies during clinic hours. No app installs, no waiting for a callback.</p>
+    </div>
+
+    <form id="consultForm" class="consult-form" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fName">Full Name*</label>
+          <input type="text" id="fName" name="fName" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="fPhone">Phone Number*</label>
+          <input type="tel" id="fPhone" name="fPhone" placeholder="10-digit mobile number" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fService">Service Interested In*</label>
+          <select id="fService" name="fService" required>
+            <option value="">Select a service</option>
+            <option>FUE / FUT Hair Transplant</option>
+            <option>Cosmetic &amp; Plastic Surgery</option>
+            <option>Body Contouring</option>
+            <option>Skin &amp; Laser Treatment</option>
+            <option>Advanced Dental Care</option>
+            <option>General Consultation</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fDate">Preferred Date</label>
+          <input type="date" id="fDate" name="fDate">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="fMsg">Message</label>
+        <textarea id="fMsg" name="fMsg" rows="4" placeholder="Tell us a bit about your requirement..."></textarea>
+      </div>
+
+      <div id="formError" class="form-error"></div>
+      <div id="formSuccess" class="form-success"></div>
+
+      <button type="submit" class="btn btn-primary">Send via WhatsApp</button>
+      <p class="form-note">By submitting, a new WhatsApp chat opens with our clinic number and your details already typed in.</p>
+    </form>
+  </div>
+</section>
+
+<section id="timing">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Visit Us</div>
+      <h2>Everything you need to plan a visit.</h2>
+    </div>
+    <div class="info-cards">
+      <div class="info-card">
+        <div class="icon-txt">Timing</div>
+        <h3>Mon – Sat, 10 AM – 8 PM</h3>
+        <p>Sunday closed. Walk-ins welcome; consultations recommended in advance.</p>
+      </div>
+      <div class="info-card">
+        <div class="icon-txt">Contact</div>
+        <h3>98269 88844</h3>
+        <p>Alternate line: 98269 88855</p>
+        <a class="tel" href="tel:+919826988844">Call the clinic →</a>
+      </div>
+      <div class="info-card">
+        <div class="icon-txt">Address</div>
+        <h3>Anurag Nagar, Indore</h3>
+        <p>154, Opposite Renaissance College, Anurag Nagar, Indore, Madhya Pradesh 452011</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Find Us</div>
+      <h2>2.4 km from the city centre.</h2>
+    </div>
+    <div class="location">
+      <div class="map-side"></div>
+      <div class="txt-side">
+        <h3>Marmm The Klinik</h3>
+        <p>154, Opposite Renaissance College, Anurag Nagar, Indore, Madhya Pradesh 452011</p>
+        <p>Open Monday to Saturday, 10:00 AM – 8:00 PM. Closed on Sundays.</p>
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Marmm+The+Klinik+Indore" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cta-banner">
+    <div class="eyebrow" style="justify-content:center; color:var(--gold-soft);">Book a Consultation</div>
+    <h2>Ready to talk to our specialists?</h2>
+    <p>Get clarity on your hair transplant graft estimate, pricing, or any cosmetic procedure — no obligation, just answers.</p>
+    <div class="hero-cta">
+      <a href="tel:+919826988844" class="btn btn-primary" style="background:var(--gold); color:var(--forest-deep);">Call 98269 88844</a>
+      <a href="https://wa.me/919826988855" class="btn btn-ghost" style="border-color:var(--ivory); color:var(--ivory);" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="flogo">Marmm The Klinik</div>
+        <p>Super-specialty cosmetic, hair restoration &amp; dental care centre in Anurag Nagar, Indore.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#book">Book Now</a></li>
+          <li><a href="#location">Location</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919826988844">98269 88844</a></li>
+          <li><a href="tel:+919826988855">98269 88855</a></li>
+          <li>Mon–Sat, 10 AM–8 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Marmm The Klinik. All rights reserved.</span>
+      <span>154, Opposite Renaissance College, Anurag Nagar, Indore, MP 452011</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="tel:+919826988844" class="call">📞 Call</a>
+  <a href="https://wa.me/919826988855" class="wa" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<div class="floating-actions" id="floatingActions">
+  <a href="tel:+919826988844" class="fab fab-call" aria-label="Call Marmm The Klinik">📞</a>
+  <a href="https://wa.me/919826988855" class="fab fab-wa" aria-label="WhatsApp Marmm The Klinik" target="_blank" rel="noopener">💬</a>
+  <button class="fab fab-top" id="backToTop" aria-label="Back to top" type="button">↑</button>
+</div>
+
+<script>
+/* =========================================================
+   Marmm The Klinik — script.js
+   Handles: mobile nav menu, tabs, booking form, floating buttons
+   ========================================================= */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  /* ---------- 1. MOBILE NAV MENU ---------- */
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+
+  if (burger && navLinks) {
+    burger.addEventListener('click', function () {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.classList.remove('open');
+      });
+    });
+  }
+
+  /* ---------- 2. TABS ---------- */
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabPanels = document.querySelectorAll('.tab-panel');
+
+  tabButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const target = btn.getAttribute('data-tab');
+
+      tabButtons.forEach(function (b) {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      tabPanels.forEach(function (p) {
+        p.classList.remove('active');
+      });
+
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+
+      const panel = document.querySelector('.tab-panel[data-panel="' + target + '"]');
+      if (panel) panel.classList.add('active');
+    });
+  });
+
+  /* ---------- 3. BOOKING FORM -> WHATSAPP ---------- */
+  const consultForm = document.getElementById('consultForm');
+  const formError = document.getElementById('formError');
+  const formSuccess = document.getElementById('formSuccess');
+
+  // IMPORTANT: change this number if the clinic's WhatsApp number ever changes.
+  const CLINIC_WHATSAPP_NUMBER = '919826988855';
+
+  if (consultForm) {
+    consultForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById('fName').value.trim();
+      const phone = document.getElementById('fPhone').value.trim();
+      const service = document.getElementById('fService').value;
+      const date = document.getElementById('fDate').value;
+      const message = document.getElementById('fMsg').value.trim();
+
+      formError.classList.remove('show');
+      formSuccess.classList.remove('show');
+
+      // Basic validation
+      if (!name || !phone || !service) {
+        formError.textContent = 'Please fill in your name, phone number, and select a service.';
+        formError.classList.add('show');
+        return;
+      }
+
+      const phoneDigitsOnly = phone.replace(/\D/g, '');
+      if (phoneDigitsOnly.length < 10) {
+        formError.textContent = 'Please enter a valid phone number (at least 10 digits).';
+        formError.classList.add('show');
+        return;
+      }
+
+      // Build the WhatsApp message
+      let text = 'Hello Marmm The Klinik, I would like to book a consultation.\n\n';
+      text += 'Name: ' + name + '\n';
+      text += 'Phone: ' + phone + '\n';
+      text += 'Service: ' + service + '\n';
+      if (date) text += 'Preferred Date: ' + date + '\n';
+      if (message) text += 'Message: ' + message;
+
+      const url = 'https://wa.me/' + CLINIC_WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+
+      formSuccess.textContent = 'Opening WhatsApp with your details...';
+      formSuccess.classList.add('show');
+
+      window.open(url, '_blank');
+      consultForm.reset();
+    });
+  }
+
+  /* ---------- 4. BACK TO TOP BUTTON ---------- */
+  const backToTop = document.getElementById('backToTop');
+
+  if (backToTop) {
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 400) {
+        backToTop.classList.add('show');
+      } else {
+        backToTop.classList.remove('show');
+      }
+    });
+
+    backToTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+});
+
+</script>
+</body>
+</html>
